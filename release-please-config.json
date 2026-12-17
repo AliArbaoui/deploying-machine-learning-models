@@ -4,7 +4,11 @@
     ".": {
       "release-type": "simple",
       "package-name": "deploying-machine-learning-models",
-      "include-component-in-tag": false
+      "changelog-path": "CHANGELOG.md",
+      "include-component-in-tag": false,
+      "include-v-in-tag": true,
+      "bump-minor-pre-major": true,
+      "bump-patch-for-minor-pre-major": true
     }
   }
 }
